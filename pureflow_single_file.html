@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Pureflow - Caméras + IA pour analyser l'état de santé des poissons et la qualité de l'eau." />
+  <title>Pureflow — Site complet</title>
+
+  <!-- STYLE UNIQUE -->
+  <style>
+    /* === STYLE.css fusionné (simplifié mais fonctionnel) === */
+    :root{
+      --bg:#061826;
+      --glass:rgba(255,255,255,.08);
+      --stroke:rgba(255,255,255,.15);
+      --txt:#e8f3ff;
+      --muted:#9fb3c8;
+      --accent:#4cc9f0;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu;
+      background:radial-gradient(1200px 800px at 10% -10%,#0b3556,#061826);
+      color:var(--txt);
+    }
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1200px;margin:auto;padding:1rem}
+    header{position:sticky;top:0;z-index:50;background:rgba(6,24,38,.7);backdrop-filter:blur(8px);border-bottom:1px solid var(--stroke)}
+    .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .brand{display:flex;gap:.6rem;align-items:center}
+    .brand-badge{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#4cc9f0,#4361ee)}
+    .navlinks a{margin-left:1rem;opacity:.8}
+    .navlinks a.active{opacity:1;color:var(--accent)}
+    section{scroll-margin-top:90px}
+    .hero{display:grid;grid-template-columns:2fr 1fr;gap:1rem}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:1rem}
+    .col-6{grid-column:span 6}
+    .col-8{grid-column:span 8}
+    .col-4{grid-column:span 4}
+    .glass{background:var(--glass);border:1px solid var(--stroke);border-radius:18px;padding:1.2rem}
+    h1,h2{margin-top:0}
+    .badge{display:inline-block;padding:.3rem .6rem;border-radius:999px;background:rgba(76,201,240,.15);margin:.2rem}
+    .btn{display:inline-block;padding:.6rem 1rem;border-radius:10px;border:1px solid var(--stroke)}
+    .btn.primary{background:linear-gradient(135deg,#4cc9f0,#4361ee)}
+    .footer{margin:3rem 0;text-align:center;opacity:.8}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+    .thumb{height:140px;border-radius:14px;background:linear-gradient(135deg,#0b3556,#061826);display:flex;align-items:end;padding:.6rem;font-size:.8rem;opacity:.85}
+    form label{display:block;margin-bottom:.6rem}
+    input,textarea,select{width:100%;padding:.5rem;border-radius:8px;border:1px solid var(--stroke);background:rgba(0,0,0,.25);color:var(--txt)}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container navbar">
+    <a class="brand" href="#accueil">
+      <div class="brand-badge"></div>
+      <strong>Pureflow</strong>
+    </a>
+    <nav class="navlinks">
+      <a href="#accueil">Accueil</a>
+      <a href="#pricing">Prix</a>
+      <a href="#gallery">Galerie</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+<!-- ACCUEIL -->
+<section id="accueil" class="hero">
+  <div class="glass">
+    <h1>Détecter plus tôt. Agir plus vite.</h1>
+    <p>Pureflow conçoit des caméras intelligentes capables d’analyser les poissons et d’identifier des signaux compatibles avec des maladies ou une dégradation de la qualité de l’eau.</p>
+    <div>
+      <span class="badge">Vision IA</span>
+      <span class="badge">Passes à poissons</span>
+      <span class="badge">Alertes</span>
+    </div>
+  </div>
+  <div class="glass">
+    <h2>Pourquoi Pureflow</h2>
+    <p>Moins d’inspections manuelles, plus de données exploitables, meilleure réactivité environnementale.</p>
+  </div>
+</section>
+
+<!-- PRIX -->
+<section id="pricing" class="glass" style="margin-top:2rem">
+  <h2>Caméras & Abonnements</h2>
+  <div class="grid">
+    <div class="glass col-4">
+      <h3>PF-Cam Lite</h3>
+      <p><strong>890 €</strong></p>
+      <p>HD, installation standard.</p>
+    </div>
+    <div class="glass col-4">
+      <h3>PF-Cam Pro</h3>
+      <p><strong>1 590 €</strong></p>
+      <p>IR, conditions difficiles.</p>
+    </div>
+    <div class="glass col-4">
+      <h3>PF-Cam Edge</h3>
+      <p><strong>2 390 €</strong></p>
+      <p>Analyse locale (edge).</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIE -->
+<section id="gallery" class="glass" style="margin-top:2rem">
+  <h2>Galerie</h2>
+  <div class="gallery">
+    <div class="thumb">Passe à poissons</div>
+    <div class="thumb">Overlay IA</div>
+    <div class="thumb">Rapports</div>
+    <div class="thumb">Salle de contrôle</div>
+    <div class="thumb">Alertes</div>
+    <div class="thumb">Inventaire</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="grid" style="margin-top:2rem">
+  <div class="glass col-8">
+    <h2>Contact</h2>
+    <form onsubmit="event.preventDefault();alert('Message simulé');">
+      <label>Nom<input required></label>
+      <label>Email<input type="email" required></label>
+      <label>Message<textarea required></textarea></label>
+      <button class="btn primary" type="submit">Envoyer</button>
+    </form>
+  </div>
+  <div class="glass col-4">
+    <h3>Coordonnées</h3>
+    <p>Email : contact@pureflow.example</p>
+    <p>Région : Occitanie</p>
+  </div>
+</section>
+
+<div class="footer">
+  © 2025 Pureflow — Fichier unique (optimisé)
+</div>
+
+</main>
+
+<!-- JS minimal -->
+<script>
+  const links=document.querySelectorAll('.navlinks a');
+  window.addEventListener('scroll',()=>{
+    let fromTop=window.scrollY+120;
+    links.forEach(l=>{
+      const sec=document.querySelector(l.getAttribute('href'));
+      if(sec && sec.offsetTop<=fromTop && sec.offsetTop+sec.offsetHeight>fromTop){
+        links.forEach(x=>x.classList.remove('active'));
+        l.classList.add('active');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
